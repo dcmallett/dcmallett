@@ -18,7 +18,7 @@ Right now I'm focused on **location-based digital experiences** and on growing m
 
 **AI Travel Quiz** turns any city into a game. It uses your location to find nearby landmarks, generates quiz questions about them, and links the answers into a walkable route.
 
-<img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind&theme=dark" height="36" /> + Mapbox · OpenTripMap · Claude AI
+<img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind&theme=dark" height="36" /> + Mapbox · OpenTripMap 
 
 ## 📚 What I'm learning
 
